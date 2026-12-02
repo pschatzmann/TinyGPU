@@ -74,9 +74,9 @@ class DisplayDriver {
   void writeColor(size_t width, size_t height, RGB_T color) {
     Sprite<RGB_T> tempSurface(width, 1, defaultFont);
     tempSurface.begin();
-    for (int i = 0; i < width; ++i) tempSurface.setPixel(i, 0, color);
+    for (size_t i = 0; i < width; ++i) tempSurface.setPixel(i, 0, color);
 
-    for (int j = 0; j < height; ++j) {
+    for (size_t j = 0; j < height; ++j) {
       writeData(tempSurface, 0, j);
     }
   }
