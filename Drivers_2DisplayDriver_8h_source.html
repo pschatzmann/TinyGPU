@@ -152,9 +152,9 @@ $(function() {
 <div class="line"><a id="l00074" name="l00074"></a><span class="lineno"><a class="line" href="classtinygpu_1_1DisplayDriver.html#a43ecedff0e0f8b703205d407ee2550b5">   74</a></span>  <span class="keywordtype">void</span> <a class="code hl_function" href="classtinygpu_1_1DisplayDriver.html#a43ecedff0e0f8b703205d407ee2550b5">writeColor</a>(size_t width, size_t height, RGB_T color) {</div>
 <div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span>    Sprite&lt;RGB_T&gt; tempSurface(width, 1, defaultFont);</div>
 <div class="line"><a id="l00076" name="l00076"></a><span class="lineno">   76</span>    tempSurface.begin();</div>
-<div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span>    <span class="keywordflow">for</span> (<span class="keywordtype">int</span> i = 0; i &lt; width; ++i) tempSurface.setPixel(i, 0, color);</div>
+<div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span>    <span class="keywordflow">for</span> (size_t i = 0; i &lt; width; ++i) tempSurface.setPixel(i, 0, color);</div>
 <div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span> </div>
-<div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span>    <span class="keywordflow">for</span> (<span class="keywordtype">int</span> j = 0; j &lt; height; ++j) {</div>
+<div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span>    <span class="keywordflow">for</span> (size_t j = 0; j &lt; height; ++j) {</div>
 <div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span>      writeData(tempSurface, 0, j);</div>
 <div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span>    }</div>
 <div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span>  }</div>
