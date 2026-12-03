@@ -1,5 +1,6 @@
 #pragma once
 #include "TinyGPUConfig.h"
+#include "TinyGPU/Boards/BoardIds.h"
 #include "TinyGPU/IO/AVIWriter.h"
 #include "TinyGPU/IO/BMPExporter.h"
 #include "TinyGPU/IO/BMPParser.h"
